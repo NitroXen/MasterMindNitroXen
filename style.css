@@ -1,0 +1,82 @@
+/* RESET CSS */
+* {
+  margin: 0;
+  padding: 0;
+  outline: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 1rem;
+}
+
+body {
+ background: white;
+ color: black;
+
+ display: grid;
+ grid-template-rows: auto 1fr auto;
+ height: 100dvh;
+}
+
+body, input, button {
+ font-family: 'sans-serif';
+}
+
+button {
+ cursor: pointer;
+}
+
+
+header{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 0;
+  background-color: #f1f1f1;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+tr{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+tr td{
+    width: 110px;
+    height: 110px;
+    border:1px solid black;
+    background-color: wheat;
+    border-radius: 50%;
+    transition: background .4s ease-in-out;
+}
+
+.tablero{
+    display: flex;
+    gap: 30px;
+    background-color: chocolate;
+    padding: 30px;
+}
+.main__select{
+    margin: 0 10px;
+    background-color:  #e3e3e3;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.main__select p{
+    text-align: center;
+}
+
+footer{
+    text-align: center;
+    padding: 10px 0;
+    background-color: #f1f1f1;
+}
